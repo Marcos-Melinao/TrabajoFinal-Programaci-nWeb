@@ -1,0 +1,207 @@
+/**@font-face {
+  font-family: 'Roboto';
+  src: url('../fonts/Roboto-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.barra-superior {
+  background-color: #9dbbeb; 
+  text-align: center;
+  padding: 10px;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 1px;
+}
+
+.contenedor {
+  display: flex;
+  justify-content: space-between; /* separa logo y menú */
+  /*align-items: center;
+  padding: 15px 30px;
+  background-color: #000;
+}
+
+.logo img {
+  height: 80px;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  background-color: antiquewhite;
+}
+
+header, nav, section, article, aside, footer {
+  padding: 1rem;
+  margin: 0.5rem;
+}
+
+header h1 {
+  text-align: center;
+}
+
+nav ul {
+  display: flex;
+  justify-content: space-around;
+  list-style: none;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+}
+
+.main section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+section, article h2 ul li{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  border-radius: 10px;
+}
+
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  text-align: center;
+}
+
+header h1 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.galeria nav ul li a {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  text-align: center;
+  border-bottom: 2px solid #333;
+  border-radius: 10px;
+}
+
+.galeria img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 8px;
+}
+
+form {
+  display: flex;
+  flex-direction: center;
+  gap: 1rem;
+  border-bottom: #f0f0f0;
+  border-radius: 10%;
+}
+
+footer {
+  text-align: center;
+  background-color: #f0f0f0;
+}
+
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  section {
+    flex-direction: column;
+  }
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('../fonts/Roboto-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* ---- BASE ---- */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: antiquewhite;
+  color: #333;
+}
+
+/* ---- CABECERA ---- */
+header h1 {
+  text-align: center;
+  border-bottom: 2px solid #333;
+  padding-bottom: .5rem;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 2rem;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+/* ---- GALERÍA ---- */
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.galeria img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* ---- FOOTER ---- */
+footer {
+  text-align: center;
+  background-color: #f0f0f0;
+  padding: 1rem;
+  margin-top: auto;
+}
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+}

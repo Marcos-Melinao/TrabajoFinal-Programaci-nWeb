@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Formulario de contacto para consultas y soporte." />
+  <meta name="author" content="Marcos" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto</title>
+  <link rel="stylesheet" href="css/normalize.css" />
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body class="contacto">
+  <header>
+    <!-- Encabezado del sitio: incluye el título y la barra de navegación -->
+    <h1>Contacto</h1>
+    <nav>
+
+       <!-- Menú de navegación principal -->
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+       <!-- Sección que contiene el formulario de contacto -->
+      <form>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+
+     <!-- Derechos de Autor-->
+    <p>&copy; 2025 Entradas a Conciertos</p>
+  </footer>
+</body>
+</html>
